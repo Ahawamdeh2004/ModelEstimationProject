@@ -1,0 +1,3 @@
+model,split,target,n_samples,MAE,RMSE,R2
+Training-mean baseline,validation,Y1,154,9.564805194805196,10.512535430681474,-0.008385728064859599
+Training-mean baseline,validation,Y2,154,8.79792207792208,9.660718270087564,-0.002302511531966367
